@@ -1,6 +1,6 @@
 # BeefSum
 
-BeefSum is a terminal utility for computing and verifying SHA-256 and MD5 checksums.
+BeefSum is a terminal utility for calculating and verifying SHA-256 and MD5 checksums.
 
 ## Usage
 
